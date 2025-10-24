@@ -1,0 +1,15 @@
+.venv/
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+reports/
+.pytest_cache
+
+.vscode/
+.DS_Store
+Thumbs.db
+
+
